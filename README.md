@@ -35,7 +35,4 @@ Semua akun menggunakan password default: **`password123`**
 | **Pejabat** | `pejabat` | Dr. H. Muhammad Ilyas, M.Ag. (Dekan) |
 | **Mahasiswa** | `mahasiswa` | Ahmad Fauzi |
 
-## 👨‍💻 Pengembang
-[Nama Lengkap Anda] - [NIM Anda]
-Jurusan Sistem Informasi - Fakultas Ushuluddin, Adab dan Dakwah (FUAD)
-Universitas Islam Negeri Sultan Aji Muhammad Idris (UINSI) Samarinda
+
