@@ -1,0 +1,10 @@
+# Folder uploads (jangan push file user)
+uploads/*
+!uploads/.gitkeep
+
+# File konfigurasi database (jika nanti passwordnya diubah)
+# config/database.php
+
+# File OS dan Editor
+.DS_Store
+.vscode/
