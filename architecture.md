@@ -1,4 +1,4 @@
-# Architecture - Sistem Informasi Persuratan (FUAD UIN Samarinda)
+# Architecture - Sistem Informasi Persuratan (FUAD UINSI Samarinda)
 
 ## 1. Tujuan
 Dokumen ini menjelaskan rancangan teknis arsitektur aplikasi Sistem Informasi Persuratan dan Tanda Tangan Elektronik berbasis web (PHP Native) dengan pola MVC.

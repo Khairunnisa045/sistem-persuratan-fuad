@@ -93,7 +93,6 @@
                     </div>
                     <div>
                         <div class="fw-bold text-white fs-6">PERSURATAN & TTE</div>
-                        <div class="small text-white-50">UAS MPSI 2026</div>
                     </div>
                 </div>
 
