@@ -11,7 +11,7 @@ defined('APP_INIT') or die('Akses langsung ditolak');
         <!-- Footer Copyright -->
         <footer class="py-3 px-4 bg-white border-top text-secondary small d-flex flex-column flex-md-row justify-content-between align-items-center">
             <div>
-                &copy; <?= date('Y') ?> <strong>Bagian Akademik FUAD</strong> — UINSI Samarinda.
+                &copy; <?= date('Y') ?> <strong>Bagian Akademik FUAD</strong> — UINSI Samarinda. Hak Cipta Dilindungi
             </div>
             <div class="mt-2 mt-md-0 d-flex align-items-center gap-3">
                 <span class="badge bg-light text-muted border">Prototype UAS MPSI</span>
