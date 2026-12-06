@@ -38,6 +38,9 @@ elseif ($status === 'Ditolak') $badgeClass = 'badge-ditolak';
             <p class="text-white-50 small mb-0">
                 Pemohon: <strong><?= htmlspecialchars($request['nama_lengkap']) ?></strong> (NIM: <?= htmlspecialchars($request['nim_nip']) ?>) &bull; Diajukan: <?= date('d M Y, H:i', strtotime($request['created_at'])) ?> WITA
             </p>
+        
+            <br><a href="https://wa.me/6281234567890" target="_blank" class="btn btn-success btn-sm mt-2">Hubungi via WA</a>
+
         </div>
         <div class="d-flex gap-2">
             <a href="index.php?page=pemeriksaan" class="btn btn-outline-light btn-sm px-3 py-2 fw-medium">
